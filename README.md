@@ -21,4 +21,4 @@ Aplicação web simples desenvolvida com HTML5, CSS3 e JavaScript que consome a 
 
 1. Clone o repositório:
    ```bash
-   git clone 
+   git clone https://github.com/gabibarbozsa/app-previsao-tempo
