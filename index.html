@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Previsão do Tempo</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1><i class="fa-solid fa-cloud-sun"></i> Previsão do Tempo</h1>
+        
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Digite o nome da cidade...">
+            <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+
+        <div id="error-message" class="error hidden">Cidade não encontrada. Tente novamente.</div>
+
+        <div id="weather-card" class="weather-card hidden">
+            <h2 id="city-name">--</h2>
+            <div class="weather-icon">
+                <img id="weather-img" src="" alt="Ícone do clima">
+            </div>
+            <div class="temp"><span id="temperature">--</span>°C</div>
+            <p id="description" class="description">--</p>
+
+            <div class="weather-details">
+                <div class="detail">
+                    <i class="fa-solid fa-temperature-half"></i>
+                    <div>
+                        <p>Sensação</p>
+                        <span id="feels-like">--</span>°C
+                    </div>
+                </div>
+                <div class="detail">
+                    <i class="fa-solid fa-droplet"></i>
+                    <div>
+                        <p>Umidade</p>
+                        <span id="humidity">--</span>%
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
